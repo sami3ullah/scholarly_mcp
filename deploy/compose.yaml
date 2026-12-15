@@ -156,7 +156,7 @@ services:
   # Bundled Postgres with pgvector, for STORE=postgres without a database of your own.
   postgres:
     profiles: [postgres]
-    image: pgvector/pgvector:0.8.7-pg18-trixie
+    image: pgvector/pgvector:1.0.0-pg18-trixie
     restart: unless-stopped
     environment:
       POSTGRES_PASSWORD: ${PG_SUPERUSER_PASSWORD:-}
