@@ -72,7 +72,7 @@ services:
 
   postgres:
     profiles: [postgres]
-    image: pgvector/pgvector:0.8.7-pg18-trixie
+    image: pgvector/pgvector:1.0.0-pg18-trixie
     environment:
       POSTGRES_PASSWORD: ${PG_SUPERUSER_PASSWORD:-scholarly-local}
       PG_INGEST_PASSWORD: ${PG_INGEST_PASSWORD:-ingest-local}
